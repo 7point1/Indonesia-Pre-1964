@@ -4,7 +4,7 @@ We examined the ≈80-year record of early instrumental seismology in Indonesia 
  <li><b>Pre-Milne era</b>: 56 events identified that were detected locally by instruments on Java between 1885 and 1897.</li>
  <li><b>Pre-Milne era</b>: Surface wave magnitudes (Ms-A94) calculated for 26 events absent from modern catalogues.</li> 
  <li><b>Milne era</b>: Surface wave magnitude (Ms*) calculated for 104 events lacking magnitudes or uncatalogued. </li>
- <li><b>Pre-Digital era</b>: Relocated 41 earthquakes at whose epicentres were at odds with their macroseismic observations.</li>
+ <li><b>Pre-Digital era</b>: Relocated 40 earthquakes whose epicentres were at odds with their macroseismic observations.</li>
 </ul>
 Our study demonstrates how integrating often overlooked macroseismic evidence with often equally overlooked early instrumental observations can improve early instrumental earthquake catalogues and identify noteworthy events for future scientific analysis.
 
