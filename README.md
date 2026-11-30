@@ -12,7 +12,7 @@ Our study demonstrates how integrating often overlooked macroseismic evidence wi
 ><p align="justify">S.S. Martin, D. Di Giacomo, and P.R. Cummins (202x), Examining early instrumental seismicity in Indonesia (1885 - 1964), <i>Journal of Seismology</i> (JOS), add_DOI_later
  </p>
 
-<img width="6932" height="3493" alt="figure-7" src="https://github.com/user-attachments/assets/60b08fc6-fa8a-4047-921f-2786d7f3ddb4" />
+<img width="6932" height="3493" alt="figure-7" src="https://github.com/user-attachments/assets/42c88583-9cd6-4ad1-a259-78e4625effcd" />
 
 All observations and results from this study can be found in the file titled "<b>Indonesia-Pre-1964-v1.xlsx</b>". These are denoted by colour-coded tabs in the aforementioned spreadsheet. The tables in the spreadsheet are summarized below and can be cross-referenced with each other. Any subsequent versions to this database will be also hosted here in this GitHub Repository (https://github.com/7point1/Indonesia-Pre-1964/). The complete citation for this database is the <b><i>Martin et al.</i></b> (202x) research paper in the Journal of Seismology recorded above.
 
