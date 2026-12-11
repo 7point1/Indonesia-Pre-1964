@@ -14,7 +14,7 @@ Our study demonstrates how integrating often overlooked macroseismic evidence wi
 
 <img width="6932" height="3493" alt="736575115-8d131cb1-5a81-47ca-a3c4-e6b0a22e5209 (1)" src="https://github.com/user-attachments/assets/31d76d93-7dcc-4bd7-a1f4-9ec06a207dd6" />
 
-All observations and results from this study can be found in the file titled "<b>Indonesia-Pre-1964-tables-S1-S9_v1.xlsx</b>". These are denoted by colour-coded tabs in the aforementioned spreadsheet. The tables in the spreadsheet are summarised below and can be cross-referenced with each other. Summaries of the reassessed ISC-GEM events can be found in the file titled "<b>Indonesia-Pre-1964-appendix_v1.pdf</b>". Any subsequent versions of these files will also be hosted here in this GitHub Repository (https://github.com/7point1/Indonesia-Pre-1964/). The complete citation for this database is the <b><i>Martin et al.</i></b> (2026) research paper in the Journal of Seismology recorded above.
+All observations and results from this study can be found in the file titled "<b>Indonesia-Pre-1964-tables-S1-S9_v1.xlsx</b>". These are denoted by colour-coded tabs in the aforementioned spreadsheet. The tables in the spreadsheet are summarised below and can be cross-referenced with each other. Summaries of the reassessed ISC-GEM events can be found in the file titled "<b>Indonesia-Pre-1964-appendix_v1.pdf</b>". Any subsequent versions of these files will also be hosted here in this GitHub Repository (https://github.com/7point1/Indonesia-Pre-1964/). The complete citation for this database is the <b><i>Martin et al.</i> (2026)</b> research paper in the Journal of Seismology recorded above.
 
 #### Table S1: Index of Events (yellow tab)
 ><p align="justify">
